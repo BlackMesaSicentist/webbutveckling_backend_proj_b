@@ -1,11 +1,22 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 using AppMvc.Models;
+using Services;
+using Services.Interfaces;
 
 namespace AppMvc.Controllers;
 
 public class HomeController : Controller
 {
+    readonly ILogger<HomeController> _logger;
+    readonly IAdminService _service = null;
+
+    public HomeController(ILogger<HomeController> logger, IAdminService service)
+    {
+        _logger = logger;
+        _service = service;
+    }
+
     public IActionResult Index()
     {
         return View();
