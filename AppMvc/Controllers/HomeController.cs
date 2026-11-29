@@ -1,8 +1,8 @@
-using System.Diagnostics;
+using AppMvc.ViewModels;
 using Microsoft.AspNetCore.Mvc;
-using AppMvc.Models;
 using Services;
 using Services.Interfaces;
+using System.Diagnostics;
 
 namespace AppMvc.Controllers;
 
@@ -17,12 +17,7 @@ public class HomeController : Controller
         _service = service;
     }
 
-    public IActionResult Index()
-    {
-        return View();
-    }
-
-    public IActionResult Privacy()
+    public async Task<IActionResult> Index()
     {
         return View();
     }

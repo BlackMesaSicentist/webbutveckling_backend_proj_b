@@ -1,8 +1,8 @@
-namespace AppMvc.Models;
-
-public class Error
+﻿namespace AppMvc.ViewModels
 {
-    public string? RequestId { get; set; }
-
-    public bool ShowRequestId => !string.IsNullOrEmpty(RequestId);
+    public class Error
+    {
+        public string RequestId { get; set; }
+        public bool ShowRequestId => !string.IsNullOrEmpty(RequestId);
+    }
 }

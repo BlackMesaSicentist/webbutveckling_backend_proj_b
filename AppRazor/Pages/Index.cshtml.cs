@@ -1,18 +1,13 @@
-using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-
-namespace AppRazor.Pages;
-
-public class IndexModel : PageModel
+namespace AppRazor.Pages
 {
-    readonly ILogger<IndexModel> _logger;
-    
-    public IndexModel(ILogger<IndexModel> logger)
+    public class IndexModel : PageModel
     {
-        _logger = logger;
-    }
-    public void OnGet()
-    {
+        readonly ILogger<IndexModel> _logger;
 
+        public IndexModel(ILogger<IndexModel> logger)
+        {
+            _logger = logger;
+        }
     }
 }
