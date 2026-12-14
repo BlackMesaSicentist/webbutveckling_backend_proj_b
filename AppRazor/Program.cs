@@ -20,6 +20,7 @@ builder.Configuration.AddSecrets(builder.Environment);
 builder.Services.AddEncryptions(builder.Configuration);
 builder.Services.AddDatabaseConnections(builder.Configuration);
 builder.Services.AddUserBasedDbContext();chrome://vivaldi-webui/startpage?section=Speed-dials&background-color=#363536
+builder.Services.AddJwtToken(builder.Configuration);
 
 // adding version and environment info
 builder.Services.AddVersionInfo();
